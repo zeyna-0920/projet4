@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - Complet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">MON PORTFOLIO</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#cv" class="active">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Bienvenue sur mon Portfolio</h1>
+            <p>Je suis une développeuse passionnée créant des expériences digitales modernes et fonctionnelles</p>
+            <a href="#projects" class="btn-main">Découvrir mon travail</a>
+        </div>
+    </section>
+
+    <main class="container" id="about">
+        <h1 class="page-title">À PROPOS DE MOI</h1>
+        <section class="about-section">
+            <div class="profile-container">
+                <img src="images/Dieneba.jpg" alt="ma photo" class="profile-img">
+            </div>
+            <div class="card about-card">
+                <h2 class="title">Qui suis-je ?</h2>
+                <hr class="separator">
+                <p class="description"> Je suis Diénéba, une développeuse web passionnée et récemment diplômée d'une licence en développement web. Je suis une technicienne supérieure dont la mission est d'apporter des solutions efficaces aux défis techniques, qu'ils soient simples ou complexes.</p>
+                <p class="description">Mon approche face à chaque problème se caractérise par une ouverture d'esprit et une capacité d'analyse qui me permettent de trouver des solutions optimales et pragmatiques.</p>
+                <p class="description">Je m'engage à livrer un code propre, robuste et maintenable pour contribuer au progrès technique.</p>
+                <h2 class="title">Mes Spécialités</h2>
+                <hr class="separator">
+                <ul class="specialties-list">
+                    <li>Développement Front-end (HTML, CSS, JavaScript)</li>
+                    <li>Frameworks modernes (React, Vue.js)</li>
+                    <li>Design UI/UX</li>
+                    <li>Développement Back-end (Node.js, PHP)</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <section class="container" id="projects">
+        <h1 class="page-title">MES PROJETS</h1>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                  <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=1770&q=80" alt="E-commerce">
+                </div>
+                <div class="project-info">
+                    <h3>E-commerce Mode Féminine</h3>
+                    <p>Site spécialisé avec système de panier et gestion des commandes. Interface intuitive et responsive.</p>
+                    <a href="#" class="btn-red">Voir le projet</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1715&q=80" alt="Tontine">
+                </div>
+                <div class="project-info">
+                    <h3>Gestion de Tontine</h3>
+                    <p>Application web sécurisée pour le suivi des cotisations et tirages au sort automatisés.</p>
+                    <a href="#" class="btn-red">Voir le projet</a>
+                </div>
+            </div>
+            <div class="project-card highlighted">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1773&q=80" alt="Immobilier">
+                </div>
+                <div class="project-info">
+                    <h3>Site Agence Immobilière</h3>
+                    <p>Plateforme complète présentant maisons et studios avec informations détaillées et localisation.</p>
+                    <a href="#" class="btn-red">Voir le projet</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="cv">
+        <h1 class="page-title">MON CV</h1>
+        <div class="card cv-card">
+            <h2 class="title">Formation</h2>
+            <hr class="separator">
+            <ul class="cv-list">
+                <li>Baccalauréat (2019-2020)</li>
+                <li>Licence Informatique (2021-2024)</li>
+                <li>Bootcamp Web - GOMYCODE (2025)</li>
+            </ul>
+			<h2 class="title">Expérience Professionnelle</h2>
+            <hr class="separator">
+            <ul class="cv-list">
+                <li>Développeuse frontend senior</li>
+                <li>Développeuse web - Agence de création numérique</li>
+                <li>Formation intensive en développement web full stack. Acquisition de compétences en HTML, CSS, JavaScript, Node.js et bases de données</li>
+            </ul>
+			
+            <h2 class="title">Compétences</h2>
+            <hr class="separator">
+            <table class="cv-table">
+                <thead>
+                    <tr>
+                        <th>Compétence</th>
+                        <th>Niveau</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML/CSS</td>
+                        <td>Expert</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Expert</td>
+                    </tr>
+                    <tr>
+                        <td>React</td>
+                        <td>Avancé</td>
+                    </tr>
+                    <tr>
+                        <td>Node.js</td>
+                        <td>Intermédiaire</td>
+                    </tr>
+                    <tr>
+                        <td>Conception UI/UX</td>
+                        <td>Intermédiaire</td>
+                     </tr>
+				 </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="container" id="contact">
+        <h1 class="page-title">CONTACTEZ-MOI</h1>
+        <div class="card contact-card">
+            <form action="#">
+                <div class="form-group">
+                    <label>Nom Complet</label>
+                    <input type="text" placeholder="Votre nom..." required>
+                </div>
+                <div class="form-group">
+                    <label>Adresse Email</label>
+                    <input type="email" placeholder="votre@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Sujet</label>
+                    <select required>
+                        <option value="">Sélectionnez un sujet</option>
+                        <option>Demande générale</option>
+                        <option>Collaboration sur projet</option>
+                        <option>Opportunité d'emploi</option>
+                        <option>Autre</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="5" placeholder="Votre message..." required></textarea>
+                </div>
+                <button type="submit" class="btn-red">Envoyer le message</button>
+            </form>
+        </div>
+
+        <div class="card contact-info-card">
+            <h2 class="title">Coordonnées</h2>
+            <hr class="separator">
+            <p class="description"><strong>Email:</strong> dienebat782@gmail.com</p>
+            <p class="description"><strong>Téléphone:</strong> (221) 770195095 </p>
+            <p class="description"><strong>Localisation:</strong> dakar, Sénégal</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="red-line"></div>
+        <p>&copy; 2025 Mon Portfolio. Tous droits réservés.</p>
+        <div class="social-links">
+            <a href=https://www.linkedin.com/uas/login-submit>LinkedIn</a>
+            <a href="https://github.com/">GitHub</a>
+            <a href="https://x.com/">Twitter</a>
+        </div>
+    </footer>
+
+</body>
+</html>
