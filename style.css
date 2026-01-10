@@ -1,3 +1,4 @@
+css
 /* 1. Reset et Bases */
 html {
     scroll-behavior: smooth; /* Permet un défilement fluide vers les sections */
@@ -18,7 +19,7 @@ body {
     min-height: 100vh;
 }
 
-/* 2. Barre de Navigation - CORRECTION EFFET BOUTON */
+/* 2. Barre de Navigation - CORRECTION */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -44,27 +45,27 @@ body {
 }
 
 .navbar ul li {
-    margin-left: 15px; /* Espacement réduit pour accommoder les boutons */
+    margin-left: 15px;
 }
 
 .navbar ul li a {
     color: #fff;
     text-decoration: none;
     font-size: 0.9rem;
-    padding: 8px 15px; /* Padding pour créer la forme du bouton */
+    padding: 8px 15px;
     border-radius: 4px;
     transition: all 0.3s ease;
     display: inline-block;
 }
 
-/* Effet bouton au survol pour TOUS les liens */
+/* Effet bouton AU SURVOL seulement */
 .navbar ul li a:hover {
     background-color: #ff0000;
     color: #ffffff;
 }
 
-/* État actif (page actuelle) */
-.navbar ul li a.active {
+/* Effet bouton AU CLIC seulement */
+.navbar ul li a:active {
     background-color: #ff0000;
     color: white;
 }
@@ -226,7 +227,7 @@ body {
     font-size: 1.2rem;
 }
 
-/* --- GRILLE DE PROJETS - IMAGES PLEINE LARGEUR --- */
+/* 6. GRILLE DE PROJETS */
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
@@ -258,7 +259,6 @@ body {
     box-shadow: 0 15px 30px rgba(0, 0, 0, 0.7);
 }
 
-/* Correction : Image remplit toute la largeur de sa div */
 .project-image {
     width: 100%;
     height: 250px;
@@ -299,7 +299,7 @@ body {
     flex-grow: 1;
 }
 
-/* --- Section CV & Contact --- */
+/* 7. Section CV & Contact */
 .cv-table {
     width: 100%;
     border-collapse: collapse;
@@ -341,7 +341,12 @@ body {
     border-radius: 4px;
 }
 
-/* 6. Footer */
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+    outline: none;
+    border-color: #ff0000;
+}
+
+/* 8. Footer */
 .footer {
     text-align: center;
     background-color: #000;
@@ -365,7 +370,7 @@ body {
     color: #ff0000;
 }
 
-/* 7. Responsive */
+/* 9. Responsive */
 @media (max-width: 768px) {
     .navbar {
         padding: 20px;
@@ -373,8 +378,25 @@ body {
     }
     .navbar ul {
         margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
     .navbar ul li {
         margin: 5px;
+    }
+    .page-title {
+        font-size: 2rem;
+    }
+    .hero {
+        height: 50vh;
+    }
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+    .projects-grid {
+        grid-template-columns: 1fr;
     }
 }
